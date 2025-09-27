@@ -1,4 +1,4 @@
-Ing.Jesús Matías R.González
+Alumno: Mauro Gabriel Gonza Roda
 
 # Numpy y compresión de listas! [Python]
 En este repositorio encontrarán los siguientes archivos:
